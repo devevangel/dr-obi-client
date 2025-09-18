@@ -1,0 +1,87 @@
+/* Wireframe styling for Dr. Obi's therapy practice */
+
+#root {
+  min-height: 100vh;
+  background-color: #f9f9f9;
+}
+
+.App {
+  min-height: 100vh;
+  font-family: "Courier New", monospace;
+}
+
+/* Global wireframe styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Courier New", monospace;
+  background-color: #f9f9f9;
+}
+
+/* Ensure consistent border styling */
+.border-2 {
+  border-width: 1px;
+}
+
+.border-black {
+  border-color: #000000;
+}
+
+/* Wireframe button hover effects */
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+/* Wireframe card hover effects */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0px #000000;
+}
+
+/* Custom scrollbar for wireframe aesthetic */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border: 2px solid #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000000;
+  border: 2px solid #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
+
+/* Focus styles for accessibility */
+button:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 3px solid #000000;
+  /* outline-offset: 2px; */
+}
+
+/* Animation for loading states */
+@keyframes wireframe-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.loading {
+  animation: wireframe-pulse 1.5s ease-in-out infinite;
+}
